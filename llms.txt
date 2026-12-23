@@ -8,6 +8,8 @@ Data snapshot: 23 Dec 2026. Settled predictions: 260 (155 wins / 105 losses), wi
 - [Predictions](https://fynefy.github.io/footbot-ai/predictions/): latest model views and pending picks
 - [Public track record](https://fynefy.github.io/footbot-ai/results/): every settled pick, wins and losses
 - [How it works](https://fynefy.github.io/footbot-ai/how-it-works/): calibration, odds sources, Wilson CI, FAQ
+- [Glossary](https://fynefy.github.io/footbot-ai/glossary/): calibrated probability, xG, ROI, Wilson CI, Brier score, confidence levels, odds sources
+- [About](https://fynefy.github.io/footbot-ai/about/): editorial policy, AI disclosure, what FootBot does not do
 - [Teams](https://fynefy.github.io/footbot-ai/teams/): team pages with model views and records
 - [Leagues](https://fynefy.github.io/footbot-ai/leagues/): league pages with model views and records
 - [RSS feed](https://fynefy.github.io/footbot-ai/rss.xml): latest predictions
