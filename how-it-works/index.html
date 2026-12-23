@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How FootBot works — calibration, odds source, Wilson CI | FootBot AI</title><meta name="description" content="Methodology behind FootBot AI: calibrated probabilities, confidence levels, real bookmaker odds vs model estimates, Wilson confidence intervals, ROI and Brier."><link rel="canonical" href="https://fynefy.github.io/footbot-ai/how-it-works/"><meta property="og:type" content="website"><meta property="og:title" content="How FootBot works — calibration, odds source, Wilson CI | FootBot AI"><meta property="og:description" content="Methodology behind FootBot AI: calibrated probabilities, confidence levels, real bookmaker odds vs model estimates, Wilson confidence intervals, ROI and Brier."><meta property="og:url" content="https://fynefy.github.io/footbot-ai/how-it-works/"><meta name="twitter:card" content="summary"><link rel="alternate" type="application/rss+xml" title="FootBot AI predictions" href="https://fynefy.github.io/footbot-ai/rss.xml"><link rel="icon" href="https://fynefy.github.io/footbot-ai/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://fynefy.github.io/footbot-ai/assets/style.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does FootBot guarantee wins?", "acceptedAnswer": {"@type": "Answer", "text": "No. Predictions are probability estimates. Every pick can lose, and losses are published in the public track record."}}, {"@type": "Question", "name": "Is FootBot a bookmaker?", "acceptedAnswer": {"@type": "Answer", "text": "No. FootBot does not accept bets, does not hold funds and is not a bookmaker. It is a football analytics service for adults (18+)."}}, {"@type": "Question", "name": "Where do the odds come from?", "acceptedAnswer": {"@type": "Answer", "text": "Real bookmaker odds were available for 5 of 260 settled picks. The rest are model estimates — our own fair-price estimate, not a price offered by a bookmaker."}}, {"@type": "Question", "name": "How is the track record measured?", "acceptedAnswer": {"@type": "Answer", "text": "Every settled pick is counted, wins and losses. Win rate is wins divided by all settled outcomes; it is shown with a Wilson 95% confidence interval. ROI is a flat 1-unit stake at the recorded odds, with losses included."}}, {"@type": "Question", "name": "Is the content AI-generated?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. The model produces probabilities and an AI analyst writes short notes. AI-assisted content is labelled; notes are opinions, not facts."}}, {"@type": "Question", "name": "What does the 95% confidence interval mean?", "acceptedAnswer": {"@type": "Answer", "text": "It describes how much the win rate could vary because of sample size. With small samples the interval is wide on purpose; it is not a guarantee for a single pick."}}]}</script></head><body><header class="site"><div class="wrap nav"><a class="brand" href="https://fynefy.github.io/footbot-ai/">FootBot <span class="dot">AI</span></a><nav><a href="https://fynefy.github.io/footbot-ai/predictions/">Predictions</a><a href="https://fynefy.github.io/footbot-ai/results/">Results</a><a href="https://fynefy.github.io/footbot-ai/how-it-works/" class="active">How it works</a></nav><a class="btn small" href="https://t.me/Footbot_AI_bot?start=web_nav">Open FootBot ↗</a></div></header><main class="wrap">
+<p class="breadcrumb"><a href="https://fynefy.github.io/footbot-ai/">Home</a> / How it works</p>
+<section class="hero" style="padding-top:22px">
+  <h1>How the model works — and how we measure it</h1>
+  <p class="lede">FootBot AI publishes football probability estimates and an honest track
+  record. This page explains what the numbers mean, where the odds come from, and what
+  the model does <em>not</em> claim.</p>
+</section>
+<h2>1. Calibrated probability</h2>
+<p>The model combines recent form, expected goals (xG), team strength and — where available —
+market odds into a raw probability. That raw number is then calibrated: a mapping is fitted
+on past settled predictions so that a shown 62% means, as closely as the data allows,
+roughly 6 wins out of 10 in comparable spots. It never means a guaranteed win.</p>
+<p>The current calibration was fitted on <b>250</b> settled predictions; Brier score 0.2442 → 0.2362 after calibration (lower is better).</p>
+<div class="note">A probability is not a tip with a promise. It is an estimate with
+uncertainty; the track record shows how well-calibrated the whole sample has been.</div>
+<h2>2. Confidence levels</h2>
+<p>Each card carries a confidence label derived from the calibrated probability band:
+<b>HIGH</b>, <b>MEDIUM</b> or <b>LOW</b>. It describes the model's confidence in its own
+probability band, not a guarantee of the outcome.</p>
+<h2>3. Odds: real bookmaker vs model estimate</h2>
+<p>When a real bookmaker price is available, it is shown as bookmaker odds and the card
+is marked accordingly. Where no market price exists, the number is a <b>model estimate</b>
+— our own estimate of a fair price. A model estimate is not a price you can necessarily
+bet at, and it must not be read as one. The results page separates ROI on real market
+odds from ROI on model estimates.</p>
+<h2>4. The public track record</h2>
+<ul>
+  <li><b>Outcomes:</b> 260 settled predictions (155 wins, 105 losses).</li>
+  <li><b>Win rate:</b> 59.6% with a Wilson 95% confidence interval of 53.6–65.4%.</li>
+  <li><b>ROI, all odds:</b> -1.1% on 260 flat 1-unit picks, losses included.</li>
+  <li><b>ROI, real bookmaker odds:</b> -35.4% on 5 pick(s).</li>
+  <li><b>ROI, model estimates:</b> -0.5% on 255 pick(s).</li>
+</ul>
+<p>A high win rate does not automatically mean profit: the odds matter. That is why ROI is
+shown separately for real bookmaker odds and for model estimates, and why losses are never
+hidden. <a href="https://fynefy.github.io/footbot-ai/results/">See the full list →</a></p>
+<h2>5. AI-assisted content</h2>
+<p>Probabilities come from a statistical model. Short “why this pick” notes are written by
+an AI analyst and are labelled as opinions, not facts. A win-rate estimate and the model
+notes can both be wrong.</p>
+<h2>6. What FootBot does not do</h2>
+<ul>
+  <li>It does not accept bets and is not a bookmaker; it does not hold or transfer funds for betting.</li>
+  <li>It does not guarantee results, income or “sure wins”.</li>
+  <li>It does not give financial advice. Predictions are sports analytics.</li>
+  <li>It is for adults (18+) only. Betting involves a risk of losing money.</li>
+</ul>
+<h2>FAQ</h2>
+<div class="faq"><details><summary>Does FootBot guarantee wins?</summary><p>No. Predictions are probability estimates. Every pick can lose, and losses are published in the public track record.</p></details><details><summary>Is FootBot a bookmaker?</summary><p>No. FootBot does not accept bets, does not hold funds and is not a bookmaker. It is a football analytics service for adults (18+).</p></details><details><summary>Where do the odds come from?</summary><p>Real bookmaker odds were available for 5 of 260 settled picks. The rest are model estimates — our own fair-price estimate, not a price offered by a bookmaker.</p></details><details><summary>How is the track record measured?</summary><p>Every settled pick is counted, wins and losses. Win rate is wins divided by all settled outcomes; it is shown with a Wilson 95% confidence interval. ROI is a flat 1-unit stake at the recorded odds, with losses included.</p></details><details><summary>Is the content AI-generated?</summary><p>Partly. The model produces probabilities and an AI analyst writes short notes. AI-assisted content is labelled; notes are opinions, not facts.</p></details><details><summary>What does the 95% confidence interval mean?</summary><p>It describes how much the win rate could vary because of sample size. With small samples the interval is wide on purpose; it is not a guarantee for a single pick.</p></details></div>
+<div class="actions"><a class="btn" href="https://t.me/Footbot_AI_bot?start=web_how">Open FootBot in Telegram</a> <a class="btn secondary" href="https://fynefy.github.io/footbot-ai/results/">See the track record</a></div>
+</main><footer class="site"><div class="wrap"><div class="links"><a href="https://fynefy.github.io/footbot-ai/">Home</a><a href="https://fynefy.github.io/footbot-ai/predictions/">Predictions</a><a href="https://fynefy.github.io/footbot-ai/results/">Results</a><a href="https://fynefy.github.io/footbot-ai/how-it-works/">How it works</a><a href="https://t.me/FootBotAI">Telegram channel</a><a href="https://t.me/Footbot_AI_bot">Telegram bot</a></div><p><b>18+.</b> FootBot AI is football analytics. It is not a bookmaker and does not accept bets. Predictions are probability estimates, not a guarantee of results and not financial advice. Past performance does not guarantee future results. Some content is AI-assisted and labelled as such.</p><p class="small">Data snapshot: 23 Dec 2026. 260 settled predictions, every loss included.</p></div></footer></body></html>
