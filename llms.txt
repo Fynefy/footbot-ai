@@ -1,0 +1,22 @@
+# FootBot AI
+
+> Football predictions with an open track record: calibrated probabilities, a Wilson 95% confidence interval, every settled loss listed, and real bookmaker odds separated from model estimates. 18+. Not a bookmaker; not financial advice.
+
+Data snapshot: 23 Dec 2026. Settled predictions: 260 (155 wins / 105 losses), win rate 59.6% (95% CI 53.6–65.4%), ROI -1.1% at flat stakes. Real bookmaker odds: 5 of 260; the rest are model estimates.
+
+## Key pages
+- [Predictions](https://fynefy.github.io/footbot-ai/predictions/): latest model views and pending picks
+- [Public track record](https://fynefy.github.io/footbot-ai/results/): every settled pick, wins and losses
+- [How it works](https://fynefy.github.io/footbot-ai/how-it-works/): calibration, odds sources, Wilson CI, FAQ
+- [Teams](https://fynefy.github.io/footbot-ai/teams/): team pages with model views and records
+- [Leagues](https://fynefy.github.io/footbot-ai/leagues/): league pages with model views and records
+- [RSS feed](https://fynefy.github.io/footbot-ai/rss.xml): latest predictions
+- [Sitemap](https://fynefy.github.io/footbot-ai/sitemap.xml)
+
+## Bot
+- [Open FootBot in Telegram](https://t.me/Footbot_AI_bot?start=web_llms): free daily predictions
+- Telegram channel: https://t.me/FootBotAI
+
+## Notes
+- A probability is an estimate with uncertainty, not a guarantee.
+- Predictions are sports analytics, not financial advice. Football betting involves a risk of losing money. 18+.

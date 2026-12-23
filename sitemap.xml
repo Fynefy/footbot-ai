@@ -3,12 +3,15 @@
 <url><loc>https://fynefy.github.io/footbot-ai/</loc><lastmod>23 Dec 2026</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/predictions/</loc><lastmod>23 Dec 2026</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/results/</loc><lastmod>23 Dec 2026</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/leagues/</loc><lastmod>23 Dec 2026</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/</loc><lastmod>23 Dec 2026</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/how-it-works/</loc><lastmod>23 Dec 2026</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/results/page/2/</loc><lastmod>23 Dec 2026</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/results/page/3/</loc><lastmod>23 Dec 2026</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/results/page/4/</loc><lastmod>23 Dec 2026</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/results/page/5/</loc><lastmod>23 Dec 2026</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/results/page/6/</loc><lastmod>23 Dec 2026</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/matches/293-galatasaray-mus-spor-kulubu/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/matches/292-goztepe-corum-fk/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/matches/291-rs-berkane-wydad-sportive-temara/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/matches/290-fenerbahce-erzincan-spor-kulubu/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -272,12 +275,12 @@
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/league-two/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/serie-a/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/tunisian-ligue-professionnelle-1/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/leagues/ziraat-turkiye-kupasi/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/chinese-super-league/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/europa-league/</loc><lastmod>2026-11-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/international-friendly-games/</loc><lastmod>2026-10-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/k-league-1/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/la-liga/</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-<url><loc>https://fynefy.github.io/footbot-ai/leagues/ziraat-turkiye-kupasi/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/2-bundesliga/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/bundesliga/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/caf-champions-league/</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -289,4 +292,84 @@
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/ligue-1/</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/ligue-2/</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://fynefy.github.io/footbot-ai/leagues/superliga/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/bucheon-fc-1995/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/cerezo-osaka/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fc-seoul/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/incheon-united/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/jeju-sk/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/jeonbuk-hyundai-motors/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/rakow-czestochowa/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/al-kholood/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/cagliari/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/daejeon-hana-citizen/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fc-badalona/</loc><lastmod>2026-10-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fc-kbenhavn/</loc><lastmod>2026-11-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fk-septemvri-sofia/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/gamba-osaka/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/kashima-antlers/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/kashiwa-reysol/</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/machida-zelvia/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/shimizu-s-pulse/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/universitatea-craiova/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/as-roma/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/abha/</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/adelaide-united/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/al-faisaly/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/al-ettifaq/</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/al-fayha/</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/al-qadsiah/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/alianza-valledupar-fc/</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/auckland-fc/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/besiktas-jk/</loc><lastmod>2026-11-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/bod-glimt/</loc><lastmod>2026-08-30</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/charlton-athletic/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/denmark/</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/deportivo-alaves/</loc><lastmod>2026-10-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/deportivo-pereira/</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/enugu-rangers-international/</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fc-barcelona/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fc-lugano/</loc><lastmod>2026-08-30</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fc-midtjylland/</loc><lastmod>2026-08-30</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fc-voluntari/</loc><lastmod>2026-09-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/fenerbahce/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/feyenoord/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/galatasaray/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/gangwon-fc/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/germany/</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/gimcheon-sangmu-fc/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/gwangju-fc/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/gornik-zabrze/</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/hertha-bsc/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/inter-turku/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/internacional/</loc><lastmod>2026-11-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/ireland/</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/jef-united-chiba/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/kf-egnatia/</loc><lastmod>2026-11-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/kasmpasa/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/lecce/</loc><lastmod>2026-09-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/lyngby/</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/mito-hollyhock/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/moreton-city-excelsior-fc/</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/neom-sc/</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/nautico/</loc><lastmod>2026-10-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/psv-eindhoven/</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/panathinaikos-fc/</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/peninsula-power/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/pohang-steelers/</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/portugal/</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/rcd-espanyol-de-barcelona/</loc><lastmod>2026-10-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/radomiak-radom/</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/sc-otelul-galati/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/sv-werder-bremen/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/sanfrecce-hiroshima/</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/serbia/</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/shandong-taishan/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/shanghai-port/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/torino/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/usl-dunkerque/</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/ulsan-hd/</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/urawa-red-diamonds/</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/vissel-kobe/</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/wigan-athletic/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://fynefy.github.io/footbot-ai/teams/worthing-fc/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
