@@ -2,7 +2,7 @@
 
 > Football predictions with an open track record: calibrated probabilities, a Wilson 95% confidence interval, every settled loss listed, and real bookmaker odds separated from model estimates. 18+. Not a bookmaker; not financial advice.
 
-Data snapshot: 24 Dec 2026. Settled predictions: 262 (156 wins / 106 losses), win rate 59.5% (95% CI 53.5–65.3%), ROI -1.3% at flat stakes. Real bookmaker odds: 5 of 262; the rest are model estimates.
+Data snapshot: 24 Dec 2026. Settled predictions: 264 (157 wins / 107 losses), win rate 59.5% (95% CI 53.5–65.2%), ROI -1.5% at flat stakes. Real bookmaker odds: 5 of 264; the rest are model estimates.
 
 ## Key pages
 - [Predictions](https://fynefy.github.io/footbot-ai/predictions/): latest model views and pending picks
